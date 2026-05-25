@@ -1,0 +1,12 @@
+{
+  "name": "weixin-claude-bridge",
+  "version": "1.0.0",
+  "description": "微信 ↔ Claude AI 桥接器，基于 iLink 协议直连",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0"
+  }
+}
